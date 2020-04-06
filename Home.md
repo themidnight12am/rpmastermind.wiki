@@ -78,7 +78,7 @@ Next, all mentioned players must reply **=sparconfirm** or **=spardeny** to join
 
 During combat, **=meleespar** will allow a character to select a melee attack and any target, and **=castspar** will allow a character to select a spell and any target. 
 
-**=useitem** can be used out of turn to restore any statistic.
+**=useitem** can be used out of turn to modify any statistic. Item usages have permanent effects on statistics.
 
 A player may enter **=pass** if they have no mana or stamina, or do not wish to attack, and **=leavespar** will remove a character from the spar, gaining no experience but having no penalty on health.
 
@@ -91,6 +91,26 @@ Characters may trade with each other using the **=trade** command. The bot does 
 ## Creating and Using NPCs
 
 Users must have the NPC role to create, post as, or edit and delete NPCs. The **=newnpc** command will create a new NPC, and users can post as characters using **=postnpc** or **=setnpc,** which sets an alias to all their posts. NPCs have a name, a shortcut, and a picture link for posting using webhooks as other characters.
+
+## Leveling and Stats
+
+Experience is gained during an encounter or spar. Winning a spar gains more experience than losing. Level differences also affect if experience is greater or lesser depending on who is higher level. The server settings control how much experience is required before leveling up. Experience is based on total damage during a spar or encounter.
+
+Health, mana and stamina are directly tied to a character's level. The ratio is controlled by server settings.
+
+Every time a character levels, they will earn stat points. Stat points can be applied to the non-level-tied statistics in any combination by the player. A GM can also grant stat points outside of encounters or spars for any reason, such as completing a quest outside the bot in regular play. GMs can also directly modify character statistics for any reason, such as completing a quest, changing races, and so on.
+
+## Melees, Spells and Buffs
+
+Melees are hand-to-hand or weapons-based physical combat. They will multiply the Attack field by their damage multiplier to calculate total damage and cost stamina.
+
+Spells are magic-based attacks. They will multiply the MagicAttack field by their damage multiplier for total damage and cost mana.
+
+Buffs are magic-based stat modifiers. They can raise or lower any statistic by a certain amount and cost mana, and can be used on self or any active character in a spar or encounter. Unlike items which have a permanent effect, buffs only last the duration of the event. For example, in an encounter, a character could use a buff to restore health to a party member, or during a spar, a character could use a buff to drastically lower an opponent's attack power.
+
+## Auto-healing
+
+The bot has the capability to auto-heal a character each turn during sparring or encounters. The three autoheal fields determine the ratio of recovery per health, mana, and stamina per turn. A fractional value, such as 0.1, will restore 10% of the statistic every turn. A value of zero will disable auto-heal for that statistic. Negative and greater than 1 values are allowed, but may result in a battle that cannot end by attacking.
 
 ## Command Reference
 
