@@ -1,6 +1,6 @@
 * [General Information](https://github.com/themidnight12am/rpmastermind/wiki#general-information)
 
-** [Bot Roles](https://github.com/themidnight12am/rpmastermind/wiki#bot-roles)
+#* [Bot Roles](https://github.com/themidnight12am/rpmastermind/wiki#bot-roles)
 
 * [Basic Setup](https://github.com/themidnight12am/rpmastermind/wiki#basic-setup)
 
