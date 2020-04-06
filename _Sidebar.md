@@ -16,7 +16,7 @@
 
 ## [Command Reference](https://github.com/themidnight12am/rpmastermind/wiki#command-reference)
 
-##[Setup Commands](https://github.com/themidnight12am/rpmastermind/wiki#setup-commands)
+## [Setup Commands](https://github.com/themidnight12am/rpmastermind/wiki#setup-commands)
 
 ### [Character Commands](https://github.com/themidnight12am/rpmastermind/wiki#character-commands)
 
