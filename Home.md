@@ -46,6 +46,8 @@ For users that are both players and NPC Managers, for example, they will need to
 
 ## Basic Setup
 
+The **=info** or **=help** command contains most of the information below.
+
 The first command that must be run for the bot to operate is the **=setadminrole** command. The bot will not create the roles, but the bot can add and remove users from the roles. The **=setadminrole** command uses an @ role mention to set the administrator role. The Administrator role does not require Discord admin permissions, or any permissions at all. It is only used by the bot to determine who can run admin commands.
 
 After the admin role is set, users in the administrator role may set the other three roles and add and remove users from those roles using the appropriate commands.
