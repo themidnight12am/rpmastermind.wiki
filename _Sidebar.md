@@ -14,7 +14,13 @@
 
 *  [Creating and Using NPCs](https://github.com/themidnight12am/rpmastermind/wiki#creating-and-using-npcs)
 
-*  [Command Reference](https://github.com/themidnight12am/rpmastermind/wiki#command-reference)
+* [Leveling and Stats](https://github.com/themidnight12am/rpmastermind/wiki#leveling-and-stats)
+
+* [Command Reference](https://github.com/themidnight12am/rpmastermind/wiki#command-reference)
+
+* [Melees, Spells and Buffs](https://github.com/themidnight12am/rpmastermind/wiki#melees-spells-and-buffs)
+
+* [Auto-Healing](https://github.com/themidnight12am/rpmastermind/wiki#auto-healing)
 
 * [Setup Commands](https://github.com/themidnight12am/rpmastermind/wiki#setup-commands)
 
