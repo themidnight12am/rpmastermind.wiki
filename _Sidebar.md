@@ -22,6 +22,10 @@
 
 * [Auto-Healing](https://github.com/themidnight12am/rpmastermind/wiki#auto-healing)
 
+* [Items and Vendors](https://github.com/themidnight12am/rpmastermind/wiki#items-and-vendors)
+
+* [Armaments and Armories](https://github.com/themidnight12am/rpmastermind/wiki#armaments-and-armories)
+
 * [Setup Commands](https://github.com/themidnight12am/rpmastermind/wiki#setup-commands)
 
 *  [Character Commands](https://github.com/themidnight12am/rpmastermind/wiki#character-commands)
@@ -48,6 +52,10 @@
 
 *  [Fun and Utility Commands](https://github.com/themidnight12am/rpmastermind/wiki#fun-and-utility-commands)
 
+* [Armament Commands](https://github.com/themidnight12am/rpmastermind/wiki#armament-commands)
+
+* [Armory Commands](https://github.com/themidnight12am/rpmastermind/wiki#armory-commands)
+
 *  [Field Reference](https://github.com/themidnight12am/rpmastermind/wiki#field-reference)
 
 *  [Server Settings Fields](https://github.com/themidnight12am/rpmastermind/wiki#server-settings-fields)
@@ -69,3 +77,7 @@
 *  [Buff Fields](https://github.com/themidnight12am/rpmastermind/wiki#buff-fields)
 
 *  [Vendor Fields](https://github.com/themidnight12am/rpmastermind/wiki#vendor-fields)
+
+*  [Armament Fields](https://github.com/themidnight12am/rpmastermind/wiki#armament-fields)
+
+*  [Armory Fields](https://github.com/themidnight12am/rpmastermind/wiki#armory-fields)
