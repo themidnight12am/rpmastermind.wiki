@@ -8,6 +8,7 @@ Welcome **to the RP Mastermind Wiki! RP Mastermind is a multipurpose Discord bot
 * Melee attacks for characters
 * Spells for characters
 * Buffs for characters
+* Armaments and armories, and equippable armaments with status modifiers.
 * Items and inventory
 * Trading items and currency between characters
 * Vendors and buying and selling from them
@@ -62,7 +63,7 @@ A player may create a new character by using the **=newchar** command. After cre
 
 A game moderator can begin a monster encounter by using the command **=newparty** followed by mentions (@) of the players in the encounter. Each player must then enter **=setencounterchar** to set a character for the encounter by using the DM system.
 
-The game moderator then use the command **=encountermonster** and selects a server monster from the list by replying to the DM. This initiates the encounter. Each character will be told it is their turn and can use **=meleemonster** to select a melee attack to strike the monster or **=castmonster** to strike the monster with a spell.
+The game moderator then use the command **=encountermonster** and selects a server monster from the list by replying to the DM. This initiates the encounter. Each character will be told it is their turn and can use **=meleemonster** to select a melee attack to strike the monster or **=castmonster** to strike the monster with a spell. **=weaponmonster** will allow a character to strike the monster with an armament.
 
 The game moderator may use **=monsterattack** on anyone's turn to randomly strike any party member with the monster's attack. The game moderator may also end the encounter early with the **=abortencounter** command, which resets all stats but does not restore items, and returns no experience or currency.
 
@@ -78,7 +79,7 @@ Next, all mentioned players must reply **=sparconfirm** or **=spardeny** to join
 
 **=beginspar** will initiate the spar.
 
-During combat, **=meleespar** will allow a character to select a melee attack and any target, and **=castspar** will allow a character to select a spell and any target. 
+During combat, **=meleespar** will allow a character to select a melee attack and any target, and **=castspar** will allow a character to select a spell and any target. **=weaponspar** allows attack with an armament.
 
 **=useitem** can be used out of turn to modify any statistic. Item usages have permanent effects on statistics.
 
@@ -89,6 +90,8 @@ A player may enter **=pass** if they have no mana or stamina, or do not wish to 
 A character may buy an item they have currency for from any vendor using the **=buy** command. The money goes to the guild bank. Characters may sell items back to the bank as long as the bank has a sufficient balance to pay the player.
 
 Characters may trade with each other using the **=trade** command. The bot does not enforce fairness, so it is up to the players to trust each other with a fair trade or to not backstab. Players can also use the **=sendcurrency** command to send each other money, even between their own characters, but again, the bot does not enforce fairness.
+
+For armamemnts, a player may use the **=buyarsm**, **=sellarms**, and **=tradearms** commands, respectively.
 
 ## Creating and Using NPCs
 
@@ -113,6 +116,18 @@ Buffs are magic-based stat modifiers. They can raise or lower any statistic by a
 ## Auto-healing
 
 The bot has the capability to auto-heal a character each turn during sparring or encounters. The three autoheal fields determine the ratio of recovery per health, mana, and stamina per turn. A fractional value, such as 0.1, will restore 10% of the statistic every turn. A value of zero will disable auto-heal for that statistic. Negative and greater than 1 values are allowed, but may result in a battle that cannot end by attacking.
+
+## Items and Vendors
+
+Items can be created with the =newitem command. Items may have effects on any stat and are permanent modifiers or boosters, as opposed to buffs which only last the duration of combat. Items are sold by vendors or may be granted by a GM for completing quests or defeating monsters.
+
+## Armaments and Vendors
+
+Armaments are specialized, equippable items that are not consumed. A character may have as many armaments in their inventory as they want, but can only equip the head, left hand, right hand, chest, and feet slots, and only with armaments that fit those slots. Armaments may have multiple effects, but only hand-slot armaments can deal damage in combat. Any armament may provide defense or a status modification to Attack, MagicAttack, or agility. Negative effects are also possible, such as a heavy broadsword that deals massive damage but has a negative effect on agility, or enchanted armaments that do damage and also boost MagicAttack. A good example would be Mercury's boots from Roman mythology, as the armament provides both Defense and an Agility boost.
+
+For damage, armaments do a random amount of damage between the maximum and the minimum specified in their data entry.
+
+Armaments are sold by armories.
 
 ## Command Reference
 
@@ -142,7 +157,7 @@ The bot has the capability to auto-heal a character each turn during sparring or
 
 * **=deleteadmin** @user1 @user2 Delete users from the admin role. Only the server owner can do this.
 
-* **=deletenpc** @user1 @user2 Delete users from the NPC role.
+* **=deletenpcuser** @user1 @user2 Delete users from the NPC role.
 
 * **=deleteplayer** @user1 @user2 Delete users from the player role.
 
@@ -193,6 +208,10 @@ The bot has the capability to auto-heal a character each turn during sparring or
 * **=denychar** Admin Decline a character for play. A reason should be provided, and the admin has the option to delete the application entirely if it cannot be fixed.
 
 * **=listunapprovedchars** None List the characters waiting to be approved or denied.
+
+* **=getcharequipped name** See what the character currently has equipped in which slots.
+
+* **=getchararms name** Get the armament inventory of a character.
 
 ### NPC commands
 
@@ -308,7 +327,9 @@ The bot has the capability to auto-heal a character each turn during sparring or
 
 * **=castmonster** Player Attack the monster with the specified spell.
 
-* meleemonster Player Attack the monster with the specified melee attack.
+* **=meleemonster** Player Attack the monster with the specified melee attack.
+
+* **=weaponmonster** Attack the monster with an armament.
 
 * **=abortencounter** Game Moderator End the encounter with no health penalty and no experience gained.
 
@@ -327,6 +348,8 @@ The bot has the capability to auto-heal a character each turn during sparring or
 * **=meleespar** Target a user's character with a melee attack.
 
 * **=castspar** Target a user's character with a spell.
+
+* **=weaponspar** Target a user's character with an armament.
 
 * **=leavespar** Leave a spar group. You gain no experience and your health returns to normal, but the other spar members do gain experience.
 
@@ -348,6 +371,12 @@ The bot has the capability to auto-heal a character each turn during sparring or
 
 * **=trade** Give an item to another character. Be careful with trades, as there's no way to guarantee the other party will trade back!
 
+* **=buyarms** Buy an armament from an armory.
+
+* **=sellarms** Sell an item back to the game for money.
+
+* **=tradearms** Give an armament to another character. Be careful with trades, as there's no way to guarantee the other party will trade back!
+
 * **=sendcurrency** Send currency to another character, including your own.
 
 * **=setbankbalance** Admin Update the bank guild balance.
@@ -360,7 +389,35 @@ The bot has the capability to auto-heal a character each turn during sparring or
 
 * **=randomooc** @user Do something random to another user.
 
-* **=roll** xdy None Roll x number of y-sided dice.
+* **=roll** x**d**y None Roll x number of y-sided dice.
+
+### Armament Commands
+
+* **=newarmament** Create a new armament.
+
+* **=editarmament** Edit an existing armament.
+
+* **=deletearmament** Delete an armament from the game.
+
+* **=givearmament** Give an armament to a character.
+
+* **=takearmament** Take an armament from a character.
+
+* **=equiparmament** Equip a character with an armament from their inventory in an available, matching slot.
+
+* **=unequiparmament** Remove an armamemnt from an equipped slot on a character.
+
+### Armory Commands
+
+* **=newarmory** Create a new armory.
+
+* **=editarmory** Edit an existing armory.
+
+* **=deletearmory** Delete an armory from the game.
+
+* **=addarmoryitem** Add items to an armory.
+
+* **=deletearmoryitem** Delete an item from the armory.
 
 ## Field Reference
 
@@ -500,6 +557,8 @@ The bot has the capability to auto-heal a character each turn during sparring or
 
 * **Modifier:**  The value this item modifies the statistic by. A positive value increases the stat, a negative one decreases it. So a healing potion could be 100, and a cursed item -500.
 
+* **Picture Link:** A picture of the item.
+
 ### Melee Attack Fields
 
 * **AttackName:**  The name of the melee attack as it appears in combat (punch, kick, body slam).
@@ -511,6 +570,8 @@ The bot has the capability to auto-heal a character each turn during sparring or
 * **DamageMultiplier:**  How much to multiply the character's base attack power by for total damage.
 
 * **Description:**  A description of the attack (free text).
+
+* **Picture Link:** A picture of the attack.
 
 ### Spell Fields
 
@@ -525,6 +586,8 @@ The bot has the capability to auto-heal a character each turn during sparring or
 * **DamageMultiplier:**  The value by which MagicAttack is multiplied for total spell damage.
 
 * **Description:**  A free text description of the spell, such as what it looks like or its effects.
+
+* **Picture Link:** A picture of the spell.
 
 ### Buff Fields
 
@@ -545,3 +608,33 @@ The bot has the capability to auto-heal a character each turn during sparring or
 * **VendorName:**  The name of the vendor as it appears in buying items.
 
 * **ItemList:**  A comma delimited list of item IDs available for purchase.
+
+### Armament Fields
+
+* ArmamentName: The display name of the armament.
+
+* Description: The free text description of the armament.
+
+* ArmamentCost: How much currency the armament will sell for.
+
+* MinimumLevel: The minimum level required to use the armament.
+
+* StatMod: The status field modified by the armament (Attack, MagicAttack or Agility)
+
+* Modifier: The amount a statistic is modified by the armament.
+
+* Slot: The slot the armament can be equipped in (Head, Hand, Chest, or Feet)
+
+* MinimumDamage: The minimum damage the armament can do (zero for status only items).
+
+* MaximumDamage: The maximum amount of damage the armament can do (zero for status only items).
+
+* Defense: The amount of defense added by the armament (zero for non-defensive armaments).
+
+* Picture Link: A picture of the armament.
+
+### Armory Fields
+
+* **ArmoryName:** The display name of the armory.
+
+* **ArmamentList:** The list of armaments for sale at this armory.
