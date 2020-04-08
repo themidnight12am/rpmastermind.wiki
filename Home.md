@@ -121,7 +121,7 @@ The bot has the capability to auto-heal a character each turn during sparring or
 
 Items can be created with the =newitem command. Items may have effects on any stat and are permanent modifiers or boosters, as opposed to buffs which only last the duration of combat. Items are sold by vendors or may be granted by a GM for completing quests or defeating monsters.
 
-## Armaments and Vendors
+## Armaments and Armories
 
 Armaments are specialized, equippable items that are not consumed. A character may have as many armaments in their inventory as they want, but can only equip the head, left hand, right hand, chest, and feet slots, and only with armaments that fit those slots. Armaments may have multiple effects, but only hand-slot armaments can deal damage in combat. Any armament may provide defense or a status modification to Attack, MagicAttack, or agility. Negative effects are also possible, such as a heavy broadsword that deals massive damage but has a negative effect on agility, or enchanted armaments that do damage and also boost MagicAttack. A good example would be Mercury's boots from Roman mythology, as the armament provides both Defense and an Agility boost.
 
