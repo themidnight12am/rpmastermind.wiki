@@ -61,6 +61,12 @@ A player may create a new character by using the **=newchar** command. After cre
 
 Keep in mind that a character must have granted spells or melees, or have equipped an armament, in order to spar or participate in an encounter, or all they will be able to do is pass.
 
+## NPCs and Alts
+
+Since players may have multiple characters, Alts are provided as a way of posting as characters in play without having to change their Discord display name. An alt must specify what user or users are allowed to control it.
+
+NPCs are non-player characters like guards, bartenders, and so on, and may be posted by anyone with the player role.
+
 ## Running an Encounter
 
 A game moderator can begin a monster encounter by using the command **=newparty** followed by mentions (@) of the players in the encounter. Each player must then enter **=setencounterchar** to set a character for the encounter by using the DM system.
@@ -169,6 +175,8 @@ Armaments are sold by armories.
 
 * **=invite** Get an invite link for the bot.
 
+**=loaddefaults** Load some very basic default melees, items, and spells to the server.
+
 ### Character Commands
 
 * **=newchar** Player Set up a new character. The bot will DM you for all new fields. An admin must approve a character to become active.
@@ -215,17 +223,29 @@ Armaments are sold by armories.
 
 * **=getchararms name** Get the armament inventory of a character.
 
+### Alt commands
+
+* **=newalt @user1 @user2** Create a new alt with the users mentioned allowed to control it.
+
+* **=postalt shortcut post** Player Post as an alt if you are in the allowed user list.
+
+* **=editalt altname** NPC Edit an alt.
+
+* **=deletealt altname** NPC Delete an alt.
+
+* **=lisalts** ** None List all server alts.
+
 ### NPC commands
 
-* **=newpc** NPC Create a new NPC.
+* **=newnpc** NPC Create a new NPC.
 
-* **=postnpc** Player Post as an NPC if you are in the allowed user list.
+* **=postnpc** Player Post as an NPC..
 
 * **=editnpc** NPC Edit an NPC.
 
 * **=deletenpc** NPC Delete an NPC.
 
-* ****=listnpcs:** ** None List all server NPCs.
+* **=listnpcs:** ** None List all server NPCs.
 
 ### Monster commands
 
@@ -392,6 +412,16 @@ Armaments are sold by armories.
 * **=randomooc** @user Do something random to another user.
 
 * **=roll** x**d**y None Roll x number of y-sided dice.
+
+* **=pause** Post a --scene paused-- as narrator.
+
+* **=unpause** Post --scene resumed-- as narrator.
+
+* **=postnarr post** Post the post message as narrator.
+
+* **=newscene** Post --new scene-- as narrator.
+
+* **=endscene** Post --end scene-- as narrator.
 
 ### Armament Commands
 
