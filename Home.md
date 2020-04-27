@@ -59,6 +59,8 @@ After the roles are set, an administrator can run the **=newsetup** command to s
 
 A player may create a new character by using the **=newchar** command. After creation, an administrator may approve the character by using **=approvechar,** or deny the character by using **=denychar.** The administrator should provide a reason for the deny and allow the player to resubmit the application. If the application is so egregious it cannot be fixed, the administrator may delete the application entirely when denying the character.
 
+Keep in mind that a character must have granted spells or melees, or have equipped an armament, in order to spar or participate in an encounter, or all they will be able to do is pass.
+
 ## Running an Encounter
 
 A game moderator can begin a monster encounter by using the command **=newparty** followed by mentions (@) of the players in the encounter. Each player must then enter **=setencounterchar** to set a character for the encounter by using the DM system.
